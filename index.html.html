@@ -1,0 +1,868 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>রাহবার কোচিং সেন্টার, খুলনা — হাদিস শরীফ MCQ পরীক্ষা (দাখিল ২০২৭)</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Hind Siliguri & Noto Sans Bengali + Amiri & Scheherazade New for crisp Arabic Harakat -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@400;600;700&family=Scheherazade+New:wght@400;700&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Hind Siliguri"', '"Noto Sans Bengali"', 'sans-serif'],
+                        arabic: ['"Scheherazade New"', '"Amiri"', 'serif'],
+                    },
+                    colors: {
+                        emerald: {
+                            850: '#064e3b',
+                            950: '#022c22',
+                        },
+                        cream: {
+                            50: '#fdfcf8',
+                            100: '#f9f6ee',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Crisp Arabic Typography with Harakat Support */
+        .arabic-text {
+            font-family: 'Scheherazade New', 'Amiri', serif;
+            font-size: 1.45em;
+            line-height: 1.9;
+            direction: rtl;
+            unicode-bidi: isolate;
+            display: inline-block;
+            padding: 0 3px;
+        }
+
+        /* Subtle Islamic Geometric Background Pattern */
+        .islamic-bg {
+            background-color: #f6f4ed;
+            background-image: 
+                radial-gradient(circle at 100% 150%, #f6f4ed 24%, #ece8da 25%, #ece8da 28%, #f6f4ed 29%, #f6f4ed 36%, #ece8da 36%, #ece8da 40%, transparent 40%, transparent),
+                radial-gradient(circle at 0 150%, #f6f4ed 24%, #ece8da 25%, #ece8da 28%, #f6f4ed 29%, #f6f4ed 36%, #ece8da 36%, #ece8da 40%, transparent 40%, transparent),
+                radial-gradient(circle at 50% 100%, #ece8da 10%, #f6f4ed 11%, #f6f4ed 23%, #ece8da 24%, #ece8da 30%, #f6f4ed 31%, #f6f4ed 43%, #ece8da 44%, #ece8da 50%, #f6f4ed 51%, #f6f4ed 63%, #ece8da 64%, #ece8da 71%, transparent 71%, transparent);
+            background-size: 60px 30px;
+        }
+
+        @keyframes pulse-urgent {
+            0%, 100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(220, 38, 38, 0.7); }
+            50% { transform: scale(1.04); box-shadow: 0 0 0 6px rgba(220, 38, 38, 0); }
+        }
+        .timer-critical {
+            animation: pulse-urgent 0.9s infinite;
+        }
+
+        /* Custom Scrollbar for Review List */
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f5f9;
+            border-radius: 8px;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #047857;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+<body class="islamic-bg min-h-screen text-slate-800 flex flex-col justify-between selection:bg-amber-200 selection:text-emerald-950">
+
+    <!-- Top Institutional Branding Header -->
+    <header class="bg-gradient-to-r from-emerald-950 via-emerald-900 to-emerald-800 text-white shadow-xl border-b-4 border-amber-500 sticky top-0 z-30">
+        <div class="max-w-3xl mx-auto px-4 py-3.5 sm:py-4">
+            <div class="flex items-center justify-between gap-3">
+                <div class="flex items-center gap-3">
+                    <!-- Islamic Crest / Emblem SVG -->
+                    <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-2xl bg-gradient-to-br from-amber-400 to-amber-600 p-0.5 shadow-lg shrink-0">
+                        <div class="w-full h-full bg-emerald-950 rounded-[14px] flex items-center justify-center text-amber-400">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 sm:h-7 sm:w-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+                            </svg>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="flex items-center gap-2 flex-wrap">
+                            <h1 class="text-lg sm:text-2xl font-bold tracking-tight text-white leading-tight">
+                                রাহবার কোচিং সেন্টার, খুলনা
+                            </h1>
+                        </div>
+                        <p class="text-xs sm:text-sm text-amber-300 font-medium mt-0.5">
+                            বিষয়: হাদিস শরীফ • টার্গেট: দাখিল ২০২৭
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Target Badge -->
+                <div class="hidden sm:flex flex-col items-end shrink-0">
+                    <span class="bg-amber-500/20 border border-amber-400/50 text-amber-300 text-xs font-bold px-3 py-1 rounded-full">
+                        ইন্সট্রাক্টর: কেফায়েত উল্লাহ
+                    </span>
+                    <span class="text-[11px] text-emerald-200 mt-1">অনলাইন মূল্যায়ন পরীক্ষা</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Wrapper -->
+    <main class="flex-grow flex items-center justify-center px-3 py-5 sm:px-4 sm:py-8">
+        <div class="w-full max-w-2xl">
+
+            <!-- Custom Notification Toast (Replaces browser alert) -->
+            <div id="toast-box" class="hidden mb-4 p-3.5 rounded-xl bg-red-50 border-l-4 border-red-600 text-red-900 shadow-lg flex items-center justify-between transition-all">
+                <div class="flex items-center gap-2.5">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-red-600 shrink-0" viewBox="0 0 20 20" fill="currentColor">
+                        <path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7 4a1 1 0 11-2 0 1 1 0 012 0zm-1-9a1 1 0 00-1 1v4a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" />
+                    </svg>
+                    <span id="toast-msg" class="text-sm font-semibold"></span>
+                </div>
+                <button onclick="hideToast()" class="text-red-500 hover:text-red-800 font-bold text-xl leading-none px-1.5">&times;</button>
+            </div>
+
+            <!-- ========================================================= -->
+            <!-- SCREEN 1: START & REGISTRATION SCREEN                     -->
+            <!-- ========================================================= -->
+            <section id="start-screen" class="bg-cream-50 rounded-3xl shadow-2xl border border-emerald-900/15 overflow-hidden">
+                <!-- Bismillah & Academic Banner -->
+                <div class="bg-gradient-to-b from-emerald-900 to-emerald-800 text-white px-6 py-6 text-center relative overflow-hidden">
+                    <p class="arabic-text text-amber-300 text-xl sm:text-2xl mb-1" dir="rtl">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+                    <h2 class="text-xl sm:text-2xl font-bold text-white">অনলাইন MCQ মূল্যায়ন পরীক্ষা</h2>
+                    <p class="text-xs sm:text-sm text-emerald-100 mt-1">
+                        অধ্যায় ২৬–৩১: সততা, ফেতনা, মদপান, সন্ত্রাস ও ইভটিজিং
+                    </p>
+
+                    <!-- Metadata Pills -->
+                    <div class="mt-4 flex flex-wrap items-center justify-center gap-2 text-xs font-semibold">
+                        <span class="bg-white/15 backdrop-blur-sm border border-white/20 px-3 py-1 rounded-full text-amber-200">
+                            👨‍🏫 ইন্সট্রাক্টর: কেফায়েত উল্লাহ
+                        </span>
+                        <span class="bg-white/15 backdrop-blur-sm border border-white/20 px-3 py-1 rounded-full text-white">
+                            🎯 ব্যাচ: দাখিল ২০২৭
+                        </span>
+                        <span class="bg-white/15 backdrop-blur-sm border border-white/20 px-3 py-1 rounded-full text-emerald-100">
+                            📝 পূর্ণমান: ৪০
+                        </span>
+                    </div>
+                </div>
+
+                <div class="p-5 sm:p-7 space-y-6">
+                    <!-- Exam Rules Card -->
+                    <div class="bg-white rounded-2xl p-4 sm:p-5 border border-emerald-800/15 shadow-sm space-y-3">
+                        <h3 class="text-base font-bold text-emerald-900 flex items-center gap-2 border-b border-slate-100 pb-2">
+                            <span class="w-6 h-6 rounded-lg bg-amber-100 text-amber-700 flex items-center justify-center text-sm">📌</span>
+                            পরীক্ষার জরুরি নিয়মাবলি:
+                        </h3>
+                        <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-sm text-slate-700">
+                            <li class="flex items-start gap-2 bg-cream-100 p-2.5 rounded-xl border border-amber-500/20">
+                                <span class="text-emerald-700 font-bold">০১.</span>
+                                <span>মোট <strong>৪০টি প্রশ্ন</strong>, প্রতিটি প্রশ্নের মান <strong>১ নম্বর</strong>।</span>
+                            </li>
+                            <li class="flex items-start gap-2 bg-cream-100 p-2.5 rounded-xl border border-amber-500/20">
+                                <span class="text-emerald-700 font-bold">০২.</span>
+                                <span>মোট সময় <strong>২০ মিনিট</strong> (প্রতি প্রশ্নে <strong>৩০ সেকেন্ড</strong>)।</span>
+                            </li>
+                            <li class="flex items-start gap-2 bg-cream-100 p-2.5 rounded-xl border border-amber-500/20">
+                                <span class="text-amber-700 font-bold">০৩.</span>
+                                <span>৩০ সেকেন্ড শেষ হলে অটোমেটিক পরের প্রশ্ন আসবে; পেছনে ফেরার সুযোগ নেই।</span>
+                            </li>
+                            <li class="flex items-start gap-2 bg-cream-100 p-2.5 rounded-xl border border-amber-500/20">
+                                <span class="text-red-600 font-bold">০৪.</span>
+                                <span>একজন শিক্ষার্থী <strong>মাত্র ১ বার</strong> পরীক্ষা দিতে পারবে। পেজ রিফ্রেশ বা ব্যাক করবেন না।</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Registration Form -->
+                    <form id="registration-form" class="space-y-4">
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                            <div class="sm:col-span-2">
+                                <label for="student-name" class="block text-sm font-bold text-emerald-950 mb-1.5">
+                                    শিক্ষার্থীর পূর্ণ নাম <span class="text-red-600">*</span>
+                                </label>
+                                <input type="text" id="student-name" required placeholder="তোমার পূর্ণ নাম লেখো..."
+                                    class="w-full px-4 py-3 rounded-xl border-2 border-slate-200 bg-white focus:border-emerald-700 focus:ring-4 focus:ring-emerald-700/10 outline-none transition text-base font-medium">
+                            </div>
+
+                            <div>
+                                <label for="student-roll" class="block text-sm font-bold text-emerald-950 mb-1.5">
+                                    রোল নম্বর <span class="text-red-600">*</span>
+                                </label>
+                                <input type="text" id="student-roll" required placeholder="যেমন: ১০১"
+                                    class="w-full px-4 py-3 rounded-xl border-2 border-slate-200 bg-white focus:border-emerald-700 focus:ring-4 focus:ring-emerald-700/10 outline-none transition text-base font-medium">
+                            </div>
+                        </div>
+
+                        <button type="submit"
+                            class="w-full mt-2 bg-gradient-to-r from-emerald-800 via-emerald-700 to-emerald-800 hover:from-emerald-900 hover:to-emerald-900 text-white font-bold py-4 px-6 rounded-2xl shadow-lg shadow-emerald-900/25 border-b-4 border-amber-500 transition transform active:scale-[0.99] flex items-center justify-center gap-2.5 text-lg">
+                            <span>পরীক্ষা শুরু করুন</span>
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-amber-300" viewBox="0 0 20 20" fill="currentColor">
+                                <path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd" />
+                            </svg>
+                        </button>
+                    </form>
+                </div>
+            </section>
+
+            <!-- ========================================================= -->
+            <!-- SCREEN 2: ACTIVE EXAM SCREEN                              -->
+            <!-- ========================================================= -->
+            <section id="exam-screen" class="hidden bg-cream-50 rounded-3xl shadow-2xl border border-emerald-900/20 overflow-hidden">
+                <!-- Exam Top Status Bar -->
+                <div class="bg-emerald-950 text-white px-4 sm:px-6 py-3.5 flex items-center justify-between gap-2">
+                    <div class="flex flex-col sm:flex-row sm:items-center gap-1 sm:gap-3">
+                        <span id="q-counter-badge" class="inline-block bg-amber-500 text-emerald-950 text-xs sm:text-sm font-extrabold px-3 py-1 rounded-lg w-fit">
+                            প্রশ্ন ১ / ৪০
+                        </span>
+                        <span id="active-student-label" class="text-xs text-emerald-200 font-medium truncate max-w-[170px] sm:max-w-[240px]">
+                            <!-- Student Name & Roll -->
+                        </span>
+                    </div>
+
+                    <!-- 30-Second Countdown Display -->
+                    <div id="timer-pill" class="flex items-center gap-2 bg-emerald-900 border-2 border-amber-400 px-3.5 py-1.5 rounded-xl shrink-0">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 sm:h-5 sm:w-5 text-amber-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                        </svg>
+                        <span id="timer-seconds" class="font-extrabold text-base sm:text-lg tabular-nums text-amber-300">
+                            ৩০ সে.
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Linear Countdown Progress Bar -->
+                <div class="w-full h-2.5 bg-slate-200 overflow-hidden">
+                    <div id="timer-progress-bar" class="h-full bg-emerald-600 transition-all duration-1000 ease-linear" style="width: 100%;"></div>
+                </div>
+
+                <!-- Question Body -->
+                <div class="p-5 sm:p-8">
+                    <div class="bg-white p-5 rounded-2xl border border-emerald-900/10 shadow-sm mb-6">
+                        <h3 id="question-title" class="text-xl sm:text-2xl font-bold text-slate-900 leading-relaxed">
+                            <!-- Question Text -->
+                        </h3>
+                    </div>
+
+                    <!-- 4 Options Grid -->
+                    <div id="options-list" class="space-y-3">
+                        <!-- Option Buttons -->
+                    </div>
+                </div>
+
+                <!-- Bottom Progress Strip -->
+                <div class="bg-emerald-900/5 px-5 py-3 border-t border-emerald-900/10 flex items-center justify-between text-xs text-slate-600">
+                    <span>যেকোনো একটি অপশনে ট্যাপ করলে উত্তর লক হবে</span>
+                    <span id="exam-percent-label" class="font-bold text-emerald-800">২.৫% সম্পন্ন</span>
+                </div>
+            </section>
+
+            <!-- ========================================================= -->
+            <!-- SCREEN 3: RESULT & WHATSAPP SUBMISSION SCREEN             -->
+            <!-- ========================================================= -->
+            <section id="result-screen" class="hidden bg-cream-50 rounded-3xl shadow-2xl border border-emerald-900/20 overflow-hidden">
+                <!-- Celebratory Scorecard Banner -->
+                <div class="bg-gradient-to-br from-emerald-950 via-emerald-900 to-emerald-800 text-white p-6 sm:p-8 text-center relative border-b-4 border-amber-500">
+                    <div id="locked-attempt-notice" class="hidden mb-3 inline-flex items-center gap-1.5 bg-amber-500/20 border border-amber-400/50 text-amber-200 text-xs font-semibold px-3.5 py-1 rounded-full">
+                        <span>🔒</span> এই ডিভাইস থেকে পরীক্ষা ইতোমধ্যে সম্পন্ন হয়েছে
+                    </div>
+
+                    <p class="text-xs sm:text-sm uppercase tracking-wider text-amber-300 font-bold">
+                        রাহবার কোচিং সেন্টার, খুলনা
+                    </p>
+                    <h2 class="text-2xl sm:text-3xl font-extrabold text-white mt-0.5">
+                        পরীক্ষার ফলাফল কার্ড
+                    </h2>
+                    <p class="text-xs sm:text-sm text-emerald-200 mt-1">
+                        বিষয়: হাদিস শরীফ • দাখিল ২০২৭ • ইন্সট্রাক্টর: কেফায়েত উল্লাহ
+                    </p>
+
+                    <!-- Student Identity Pill -->
+                    <div class="mt-4 inline-block bg-white/10 backdrop-blur-sm border border-white/20 px-4 py-1.5 rounded-xl text-sm font-semibold text-white">
+                        <span id="res-student-identity"></span>
+                    </div>
+
+                    <!-- Score & Grade Ring -->
+                    <div class="mt-5 flex flex-col items-center justify-center">
+                        <div class="w-32 h-32 sm:w-36 sm:h-36 rounded-full bg-emerald-950/70 border-4 border-amber-400 shadow-xl flex flex-col items-center justify-center">
+                            <span id="res-score-big" class="text-4xl sm:text-5xl font-extrabold text-amber-300 leading-none">০</span>
+                            <span class="text-xs sm:text-sm text-emerald-100 font-semibold mt-1">মোট ৪০ এর মধ্যে</span>
+                            <span id="res-percentage-badge" class="mt-1 text-[11px] bg-amber-400 text-emerald-950 font-bold px-2 py-0.5 rounded-full">০%</span>
+                        </div>
+
+                        <!-- Grade / Remark -->
+                        <div id="res-grade-banner" class="mt-3 px-4 py-1.5 rounded-full bg-amber-500/20 border border-amber-400/50 text-amber-200 text-sm font-bold">
+                            <!-- Dynamic Grade -->
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Breakdown & WhatsApp CTA -->
+                <div class="p-5 sm:p-7 space-y-6">
+                    <!-- 3-Column Breakdown -->
+                    <div class="grid grid-cols-3 gap-3 text-center">
+                        <div class="p-3.5 rounded-2xl bg-emerald-50 border border-emerald-200 shadow-sm">
+                            <p class="text-xs font-bold text-emerald-700">সঠিক উত্তর</p>
+                            <p id="res-correct-count" class="text-2xl sm:text-3xl font-extrabold text-emerald-900 mt-0.5">০</p>
+                        </div>
+                        <div class="p-3.5 rounded-2xl bg-red-50 border border-red-200 shadow-sm">
+                            <p class="text-xs font-bold text-red-700">ভুল উত্তর</p>
+                            <p id="res-wrong-count" class="text-2xl sm:text-3xl font-extrabold text-red-800 mt-0.5">০</p>
+                        </div>
+                        <div class="p-3.5 rounded-2xl bg-amber-50 border border-amber-200 shadow-sm">
+                            <p class="text-xs font-bold text-amber-700">অনুত্তরিত</p>
+                            <p id="res-skipped-count" class="text-2xl sm:text-3xl font-extrabold text-amber-800 mt-0.5">০</p>
+                        </div>
+                    </div>
+
+                    <!-- Primary WhatsApp Submit Card -->
+                    <div class="p-5 rounded-2xl bg-gradient-to-b from-green-50 to-emerald-50/70 border-2 border-green-500/40 shadow-md text-center space-y-3.5">
+                        <div class="inline-flex items-center gap-1.5 bg-green-600 text-white text-xs font-bold px-3 py-1 rounded-full">
+                            <span>📲</span> জরুরি নির্দেশনা
+                        </div>
+                        <p class="text-sm sm:text-base font-bold text-emerald-950">
+                            তোমার ফলাফল রেকর্ড করতে নিচের সবুজ বাটনে ক্লিক করে ইন্সট্রাক্টরকে WhatsApp-এ পাঠিয়ে দাও:
+                        </p>
+
+                        <a id="wa-submit-link" href="#" target="_blank" rel="noopener noreferrer"
+                            class="w-full bg-[#25D366] hover:bg-[#1ebe5d] text-white font-extrabold py-4 px-5 rounded-2xl shadow-lg shadow-green-600/30 transition transform active:scale-[0.98] flex items-center justify-center gap-2.5 text-base sm:text-lg">
+                            <!-- WhatsApp Logo SVG -->
+                            <svg class="w-6 h-6 fill-current shrink-0" viewBox="0 0 24 24">
+                                <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+                            </svg>
+                            <span>ইন্সট্রাক্টরকে ফলাফল পাঠান (WhatsApp)</span>
+                        </a>
+
+                        <!-- Fallback Copy Report Button -->
+                        <div class="pt-1 flex items-center justify-center gap-3">
+                            <button type="button" id="copy-report-btn" onclick="copyReportToClipboard()"
+                                class="inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold text-emerald-800 hover:text-emerald-950 bg-white border border-emerald-300 px-4 py-2 rounded-xl shadow-sm transition active:scale-95">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+                                </svg>
+                                <span id="copy-btn-text">কপি রিপোর্ট (Copy Report)</span>
+                            </button>
+                            <span class="text-xs text-slate-500">নম্বর: 01725941277</span>
+                        </div>
+                    </div>
+
+                    <!-- Full 40-Question Answer Review Accordion -->
+                    <div class="border-t border-slate-200 pt-4">
+                        <button type="button" onclick="toggleAnswerReview()"
+                            class="w-full py-3 px-4 rounded-2xl bg-emerald-900/5 hover:bg-emerald-900/10 text-emerald-950 font-bold text-sm flex items-center justify-between transition">
+                            <span class="flex items-center gap-2">
+                                <span>📖</span> সম্পূর্ণ উত্তরপত্র পর্যালোচনা দেখুন (৪০টি প্রশ্ন)
+                            </span>
+                            <svg id="accordion-arrow" xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-emerald-800 transition-transform duration-200" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                            </svg>
+                        </button>
+
+                        <div id="answer-review-container" class="hidden mt-4 space-y-3 max-h-[420px] overflow-y-auto pr-1">
+                            <!-- Review Cards Injected Dynamically -->
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <!-- Institutional Footer with Subtle Teacher Reset -->
+    <footer class="py-4 px-4 text-center text-xs text-slate-600 border-t border-emerald-900/10 bg-white/60 backdrop-blur-sm">
+        <p class="font-semibold text-emerald-950">রাহবার কোচিং সেন্টার, খুলনা • ইন্সট্রাক্টর: কেফায়েত উল্লাহ</p>
+        <p class="text-[11px] text-slate-500 mt-0.5">টার্গেট ব্যাচ: দাখিল ২০২৭ | বিষয়: হাদিস শরীফ</p>
+        <button type="button" onclick="openResetModal()" class="mt-1.5 text-[11px] text-slate-400 hover:text-emerald-800 underline transition">
+            Teacher Reset
+        </button>
+    </footer>
+
+    <!-- Teacher Reset PIN Modal -->
+    <div id="teacher-reset-modal" class="hidden fixed inset-0 bg-emerald-950/60 backdrop-blur-sm z-50 flex items-center justify-center p-4">
+        <div class="bg-white rounded-2xl max-w-sm w-full p-6 shadow-2xl border border-emerald-900/15 space-y-4">
+            <div class="flex items-center justify-between">
+                <h3 class="text-lg font-bold text-emerald-950">শিক্ষক রিসেট প্যানেল</h3>
+                <button type="button" onclick="closeResetModal()" class="text-slate-400 hover:text-slate-700 text-xl font-bold">&times;</button>
+            </div>
+            <p class="text-xs text-slate-600 leading-relaxed">
+                এই ডিভাইসের পূর্বের পরীক্ষার রেকর্ড মুছে নতুন করে পরীক্ষা চালু করতে শিক্ষক পিন (<code class="bg-amber-100 text-amber-900 px-1.5 py-0.5 rounded font-bold">reset123</code>) প্রবেশ করান:
+            </p>
+            <input type="password" id="teacher-pin-input" placeholder="পিন কোড লিখুন..."
+                class="w-full px-3.5 py-2.5 rounded-xl border-2 border-slate-200 focus:border-emerald-700 outline-none text-sm">
+            <div class="flex justify-end gap-2 pt-1">
+                <button type="button" onclick="closeResetModal()" class="px-4 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-bold">বাতিল</button>
+                <button type="button" onclick="confirmTeacherReset()" class="px-4 py-2 rounded-xl bg-red-600 hover:bg-red-700 text-white text-xs font-bold">রিসেট করুন</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hidden textarea for safe clipboard fallback -->
+    <textarea id="clipboard-helper" class="sr-only" aria-hidden="true"></textarea>
+
+    <script>
+        // ============================================================
+        // 1. CONFIGURATION & EXACT 40 HARD MCQ QUESTIONS
+        // ============================================================
+        const INSTRUCTOR_WHATSAPP = "8801725941277";
+        const STORAGE_KEY = "rahbar_hadith_2027_submitted";
+        const TEACHER_PIN = "reset123";
+        const SECONDS_PER_QUESTION = 30;
+        const OPTION_PREFIXES = ["ক", "খ", "গ", "ঘ"];
+        const BN_NUMS = ["০", "১", "২", "৩", "৪", "৫", "৬", "৭", "৮", "৯"];
+
+        function toBengaliNumber(num) {
+            return String(num).replace(/\d/g, d => BN_NUMS[d]);
+        }
+
+        // Wraps Arabic segments with RTL span & Scheherazade/Amiri font for clear harakat
+        function formatBilingualText(text) {
+            const arabicPattern = /([\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF\uFB50-\uFDFF\uFE70-\uFEFF]+(?:\s+[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF\uFB50-\uFDFF\uFE70-\uFEFF]+)*)/g;
+            return text.replace(arabicPattern, '<span class="arabic-text" dir="rtl">$1</span>');
+        }
+
+        const MCQ_BANK = [
+            { q: "يَعُدُّ-এর সীগাহ কী?", options: ["وَاحِدٌ مُذَكَّرٌ غَائِبٌ", "وَاحِدٌ مُؤَنَّثٌ غَائِبٌ", "وَاحِدٌ مُؤَنَّثٌ حَاضِرٌ", "وَاحِدٌ مُتَكَلِّمٌ"], ans: 0 },
+            { q: "يُطِيلُ শব্দের মাসদার কী?", options: ["الطَّوْلُ", "الطُّولُ", "الْإِطَالَةُ", "الْمُطَاوَلَةُ"], ans: 2 },
+            { q: "اِسْتَبْرَأَ শব্দের অর্থ কী?", options: ["সে দায়িত্ববান হলো", "সে দায়িত্বপ্রাপ্ত হলো", "সে দায়িত্বমুক্ত হলো", "সে দায়িত্ব নিতে অস্বীকার করলো"], ans: 2 },
+            { q: "أَحَلَّ اللَّهُ الْبَيْعَ وَحَرَّمَ الرِّبَا আয়াতটি কোন সূরার?", options: ["সূরা আল ফাতিহার", "সূরা বাকারার", "সূরা ইয়াসিনের", "সূরা কদরের"], ans: 1 },
+            { q: "فَرِيضَةٌ-এর বহুবচন কী?", options: ["فَرَائِضُ", "فَرِيضَاتٌ", "فَرْضِيَّاتٌ", "فَرْضٌ"], ans: 0 },
+            { q: "فَسَدَ الْجَسَدُ كُلُّهُ এই প্রক্রিয়াটি কখন হয়?", options: ["যখন মস্তিষ্ক নষ্ট হয়", "যখন কলব নষ্ট হয়", "যখন শরীর ভালো থাকে", "যখন চোখ ভালো থাকে"], ans: 1 },
+            { q: "طَلَبَ শব্দটির বাব কী?", options: ["نَصَرَ", "ضَرَبَ", "سَمِعَ", "فَتَحَ"], ans: 0 },
+            { q: "কুরআন কয়টি দিক নিয়ে নাযিল হয়েছে?", options: ["৪টি", "৫টি", "৬টি", "৭টি"], ans: 3 },
+            { q: "মুহকাম আয়াতের ওপর কী করতে হবে?", options: ["ঈমান", "আমল", "পরিত্যাগ", "তাওয়াক্কুফ"], ans: 1 },
+            { q: "مُتَشَابِهٌ শব্দটির বাব কী?", options: ["إِفْعَالٌ", "اِفْتِعَالٌ", "تَفَاعُلٌ", "مُفَاعَلَةٌ"], ans: 2 },
+            { q: "حَرَّمَا শব্দটির মাসদার কী?", options: ["تَحْرِيمٌ", "تَحْرَامٌ", "حَرَامٌ", "حَرِيمٌ"], ans: 0 },
+            { q: "কোন বিষয়সমূহ আল্লাহ তায়ালার সংরক্ষিত এলাকা?", options: ["হালাল", "হারাম", "জায়েয", "মুবাহ"], ans: 1 },
+            { q: "لَا يُكَلِّمُهُمْ শব্দটির বাব কী?", options: ["بَابُ تَفْعِيلٍ", "بَابُ إِفْعَالٍ", "بَابُ مُفَاعَلَةٍ", "بَابُ اِفْتِعَالٍ"], ans: 0 },
+            { q: "কাদের অনুসরণ করলে কোনো প্রকারের বিভ্রান্ত হওয়ার সম্ভাবনা নেই?", options: ["সাহাবায়ে কেরাম", "রাজা-বাদশাহ", "নেতৃবৃন্দ", "সম্পদশালী"], ans: 0 },
+            { q: "আখেরি যামানায় মসজিদগুলো কেমন হবে?", options: ["জীর্ণশীর্ণ", "সুসজ্জিত", "নামাজী দ্বারা পরিপূর্ণ", "মুসল্লিশূন্য"], ans: 1 },
+            { q: "শেষ যামানায় মুমিনের জন্য মৃত্যু শ্রেয় হবে কেন?", options: ["সম্পদ বৃদ্ধির আশঙ্কায়", "ফেতনায় পড়ার আশঙ্কায়", "বিপদের আশঙ্কায়", "অত্যাচারের আশঙ্কায়"], ans: 1 },
+            { q: "শেষ যামানায় জমিনের মধ্যে নিকৃষ্টতম হবে কারা?", options: ["নেতাগণ", "বিদ্বানগণ", "ব্যবসায়ীগণ", "কর্মচারীগণ"], ans: 1 },
+            { q: "শেষ যামানায় সৌভাগ্যবান ব্যক্তি হবে কে?", options: ["ফেতনায় পতিত ব্যক্তি", "ফেতনা থেকে মুক্তিপ্রাপ্ত ব্যক্তি", "ফেতনা মোকাবিলাকারী", "ফেতনাবাজদের দমনকারী"], ans: 1 },
+            { q: "أَفْضَلُ শব্দের বাহাস কোনটি?", options: ["اِسْمُ مَفْعُولٍ", "اِسْمُ فَاعِلٍ", "اِسْمُ تَفْضِيلٍ", "اِسْمُ ظَرْفٍ"], ans: 2 },
+            { q: "يَأْتِي শব্দের সীগাহ কী?", options: ["وَاحِدٌ مُذَكَّرٌ غَائِبٌ", "وَاحِدٌ مُؤَنَّثٌ غَائِبٌ", "وَاحِدٌ مُؤَنَّثٌ حَاضِرٌ", "وَاحِدٌ مُتَكَلِّمٌ"], ans: 0 },
+            { q: "يَتَقَارَبُ শব্দের বাব কী?", options: ["إِفْعَالٌ", "تَفْعِيلٌ", "تَفَاعُلٌ", "مُفَاعَلَةٌ"], ans: 2 },
+            { q: "কাদের সমালোচনা করা বৈধ নয়?", options: ["নেতা-নেত্রীদের", "ওলামায়ে কেরামের", "মাযহাবের ইমামদের", "সাহাবায়ে কেরামের"], ans: 3 },
+            { q: "মদ হারামের অমোঘ বিধান কোন সূরায় নাযিল হয়েছে?", options: ["ফাতিহা", "বাকারা", "নিসা", "মায়িদা"], ans: 3 },
+            { q: "কবীরা গুনাহ কীভাবে করলে ঈমান চলে যায়?", options: ["বৈধ জ্ঞানে করলে", "নির্ভয়ে করলে", "বারবার করলে", "তওবা না করলে"], ans: 0 },
+            { q: "মদের সাথে জড়িত কত শ্রেণির লোকের প্রতি আল্লাহ তায়ালা লানত করেছেন?", options: ["তিন", "পাঁচ", "সাত", "দশ"], ans: 3 },
+            { q: "সাধারণত কয় শ্রেণির বস্তু থেকে মদ তৈরি হয়?", options: ["চার", "পাঁচ", "ছয়", "সাত"], ans: 1 },
+            { q: "شَرِبَ শব্দের বাব কী?", options: ["نَصَرَ", "سَمِعَ", "ضَرَبَ", "فَتَحَ"], ans: 1 },
+            { q: "يَقُولُ শব্দের মাদ্দাহ কী?", options: ["ي ق ل", "ي ق و", "ق و ل", "ق ي ل"], ans: 2 },
+            { q: "الْإِرْهَابُ শব্দের অর্থ কী?", options: ["সন্ত্রাসী কর্মকাণ্ড", "ডাকাতি", "চুরি", "ছিনতাই"], ans: 0 },
+            { q: "দোযখের কুকুর হবে কারা?", options: ["শিয়া সম্প্রদায়", "খারেজী সম্প্রদায়", "মুরজিয়া সম্প্রদায়", "মুতাযেলা সম্প্রদায়"], ans: 1 },
+            { q: "আযারেকা উপদলটি কোন দলের অন্তর্ভুক্ত?", options: ["শিয়া সম্প্রদায়", "মুতাযেলা সম্প্রদায়", "খারেজী সম্প্রদায়", "মুরজিয়া সম্প্রদায়"], ans: 2 },
+            { q: "حَدَّثَ শব্দটি কোন সীগাহ?", options: ["وَاحِدٌ مُذَكَّرٌ غَائِبٌ", "جَمْعٌ مُذَكَّرٌ غَائِبٌ", "وَاحِدٌ مُذَكَّرٌ حَاضِرٌ", "وَاحِدٌ مُتَكَلِّمٌ"], ans: 0 },
+            { q: "কোন যুদ্ধের পর খারেজী সম্প্রদায়ের সৃষ্টি হয়?", options: ["বদর", "উহুদ", "ইয়ামামাহ", "সিফফীন"], ans: 3 },
+            { q: "মুসলমানদের ওপর অস্ত্রধারণ করার হুকুম কী?", options: ["কবীরা গুনাহ", "মাকরূহ তাহরীমী", "সগীরা গুনাহ", "মাকরূহ তানযীহী"], ans: 0 },
+            { q: "يُعَجِّلُ শব্দটির বাব কী?", options: ["إِفْعَالٌ", "مُفَاعَلَةٌ", "تَفْعِيلٌ", "تَفَعُّلٌ"], ans: 2 },
+            { q: "جِهَادٌ শব্দের মাদ্দাহ—", options: ["ج هـ د", "ج و د", "ج ي د", "ج ا د"], ans: 0 },
+            { q: "জান্নাতের শুভধন কে পাবেন?", options: ["হযরত বেলাল (রা)", "হযরত আয়েশা (রা)", "হযরত আলী (রা)", "হযরত ওমর (রা)"], ans: 2 },
+            { q: "কাসেম ইবনে আবদুর রহমান কোন স্তরের আলেম ছিলেন?", options: ["সাহাবী", "তাবউল আতবা", "তাবে তাবেয়ীন", "তাবেয়ী"], ans: 3 },
+            { q: "বেগানা মহিলাদের দিকে দৃষ্টি নিক্ষেপের হুকুম কী?", options: ["মাকরূহ তানযীহী", "মাকরূহ তাহরীমী", "হারাম", "অনুচিত"], ans: 2 },
+            { q: "التَّفَحُّشُ শব্দটির বাব কোনটি?", options: ["بَابُ تَفَعُّلٍ", "بَابُ إِفْعَالٍ", "بَابُ ضَرَبَ يَضْرِبُ", "بَابُ تَفْعِيلٍ"], ans: 0 }
+        ];
+
+        // ============================================================
+        // 2. STATE VARIABLES
+        // ============================================================
+        let studentName = "";
+        let studentRoll = "";
+        let currentQuestionIndex = 0;
+        let selectedAnswers = []; // -1 means skipped/timeout
+        let remainingSeconds = SECONDS_PER_QUESTION;
+        let countdownTimer = null;
+        let optionLocked = false;
+        let isExamInProgress = false;
+        let generatedWhatsAppReport = "";
+
+        // ============================================================
+        // 3. INITIALIZATION & ANTI-CHEAT GUARDS
+        // ============================================================
+        window.addEventListener("DOMContentLoaded", () => {
+            try {
+                const saved = localStorage.getItem(STORAGE_KEY);
+                if (saved) {
+                    const parsed = JSON.parse(saved);
+                    if (parsed && parsed.submitted === true) {
+                        studentName = parsed.name;
+                        studentRoll = parsed.roll;
+                        selectedAnswers = parsed.answers || [];
+                        renderResultScreen(true, false);
+                        return;
+                    }
+                }
+            } catch (err) {
+                console.error("Storage access error:", err);
+            }
+            document.getElementById("start-screen").classList.remove("hidden");
+        });
+
+        // Warn student if attempting to refresh or close tab during active exam
+        window.addEventListener("beforeunload", (e) => {
+            if (isExamInProgress) {
+                e.preventDefault();
+                e.returnValue = "পরীক্ষা চলাকালীন পেজ রিফ্রেশ করলে আপনার পরীক্ষা বাতিল হতে পারে!";
+            }
+        });
+
+        function showToast(message) {
+            const box = document.getElementById("toast-box");
+            document.getElementById("toast-msg").textContent = message;
+            box.classList.remove("hidden");
+        }
+        function hideToast() {
+            document.getElementById("toast-box").classList.add("hidden");
+        }
+
+        // ============================================================
+        // 4. START EXAM FLOW
+        // ============================================================
+        document.getElementById("registration-form").addEventListener("submit", (e) => {
+            e.preventDefault();
+            hideToast();
+
+            const nameVal = document.getElementById("student-name").value.trim();
+            const rollVal = document.getElementById("student-roll").value.trim();
+
+            if (!nameVal || !rollVal) {
+                showToast("অনুগ্রহ করে তোমার পূর্ণ নাম এবং রোল নম্বর লিখো।");
+                return;
+            }
+
+            studentName = nameVal;
+            studentRoll = rollVal;
+            currentQuestionIndex = 0;
+            selectedAnswers = new Array(MCQ_BANK.length).fill(-1);
+            isExamInProgress = true;
+
+            document.getElementById("start-screen").classList.add("hidden");
+            document.getElementById("exam-screen").classList.remove("hidden");
+            document.getElementById("active-student-label").textContent = `${studentName} (রোল: ${studentRoll})`;
+
+            renderQuestion();
+        });
+
+        // ============================================================
+        // 5. QUESTION & 30-SECOND TIMER ENGINE
+        // ============================================================
+        function renderQuestion() {
+            clearInterval(countdownTimer);
+            optionLocked = false;
+            remainingSeconds = SECONDS_PER_QUESTION;
+
+            const item = MCQ_BANK[currentQuestionIndex];
+            const total = MCQ_BANK.length;
+
+            // Update header counters
+            document.getElementById("q-counter-badge").textContent = `প্রশ্ন ${toBengaliNumber(currentQuestionIndex + 1)} / ${toBengaliNumber(total)}`;
+            const progressPct = ((currentQuestionIndex + 1) / total * 100).toFixed(1);
+            document.getElementById("exam-percent-label").textContent = `${toBengaliNumber(progressPct)}% সম্পন্ন`;
+
+            // Render Question Title with Arabic harakat support
+            document.getElementById("question-title").innerHTML = `${toBengaliNumber(currentQuestionIndex + 1)}. ${formatBilingualText(item.q)}`;
+
+            // Render Options
+            const optionsList = document.getElementById("options-list");
+            optionsList.innerHTML = "";
+
+            item.options.forEach((optText, idx) => {
+                const btn = document.createElement("button");
+                btn.type = "button";
+                btn.className = "mcq-opt-btn w-full text-left p-4 rounded-2xl border-2 border-slate-200 bg-white hover:border-emerald-600 hover:bg-emerald-50/60 transition-all flex items-center gap-3.5 shadow-sm active:scale-[0.99] group";
+                btn.innerHTML = `
+                    <span class="w-9 h-9 rounded-xl bg-emerald-900/10 text-emerald-900 group-hover:bg-emerald-800 group-hover:text-amber-300 font-extrabold flex items-center justify-center shrink-0 transition-colors text-base">
+                        ${OPTION_PREFIXES[idx]}
+                    </span>
+                    <span class="text-base sm:text-lg font-semibold text-slate-800 leading-snug">
+                        ${formatBilingualText(optText)}
+                    </span>
+                `;
+                btn.addEventListener("click", () => selectOption(idx, btn));
+                optionsList.appendChild(btn);
+            });
+
+            updateTimerVisuals();
+            countdownTimer = setInterval(() => {
+                remainingSeconds--;
+                updateTimerVisuals();
+
+                if (remainingSeconds <= 0) {
+                    clearInterval(countdownTimer);
+                    onQuestionTimeout();
+                }
+            }, 1000);
+        }
+
+        function updateTimerVisuals() {
+            const secLabel = document.getElementById("timer-seconds");
+            const bar = document.getElementById("timer-progress-bar");
+            const pill = document.getElementById("timer-pill");
+
+            const safeSec = Math.max(0, remainingSeconds);
+            secLabel.textContent = `${toBengaliNumber(safeSec)} সে.`;
+            bar.style.width = `${(safeSec / SECONDS_PER_QUESTION) * 100}%`;
+
+            // Color transitions: Emerald (>10s) -> Amber (<=10s) -> Red Pulse (<=5s)
+            if (safeSec <= 5) {
+                bar.classList.remove("bg-emerald-600", "bg-amber-500");
+                bar.classList.add("bg-red-600");
+                pill.classList.remove("border-amber-400", "bg-emerald-900");
+                pill.classList.add("border-red-400", "bg-red-950", "timer-critical");
+                secLabel.classList.remove("text-amber-300");
+                secLabel.classList.add("text-red-300");
+            } else if (safeSec <= 10) {
+                bar.classList.remove("bg-emerald-600", "bg-red-600");
+                bar.classList.add("bg-amber-500");
+                pill.classList.remove("border-red-400", "bg-red-950", "timer-critical");
+                pill.classList.add("border-amber-400", "bg-emerald-900");
+                secLabel.classList.add("text-amber-300");
+                secLabel.classList.remove("text-red-300");
+            } else {
+                bar.classList.add("bg-emerald-600");
+                bar.classList.remove("bg-amber-500", "bg-red-600");
+                pill.classList.remove("border-red-400", "bg-red-950", "timer-critical");
+                pill.classList.add("border-amber-400", "bg-emerald-900");
+                secLabel.classList.add("text-amber-300");
+                secLabel.classList.remove("text-red-300");
+            }
+        }
+
+        function selectOption(chosenIdx, btnEl) {
+            if (optionLocked) return;
+            optionLocked = true;
+            clearInterval(countdownTimer);
+
+            selectedAnswers[currentQuestionIndex] = chosenIdx;
+
+            // Highlight chosen option briefly (350ms)
+            document.querySelectorAll(".mcq-opt-btn").forEach(b => b.disabled = true);
+            btnEl.classList.remove("border-slate-200", "bg-white", "hover:border-emerald-600");
+            btnEl.classList.add("border-emerald-700", "bg-emerald-100", "ring-2", "ring-amber-400");
+
+            setTimeout(() => {
+                advanceQuestion();
+            }, 350);
+        }
+
+        function onQuestionTimeout() {
+            if (optionLocked) return;
+            optionLocked = true;
+            selectedAnswers[currentQuestionIndex] = -1;
+            advanceQuestion();
+        }
+
+        function advanceQuestion() {
+            currentQuestionIndex++;
+            if (currentQuestionIndex < MCQ_BANK.length) {
+                renderQuestion();
+            } else {
+                completeExam();
+            }
+        }
+
+        // ============================================================
+        // 6. COMPLETE EXAM, SAVE LOCK & GENERATE WHATSAPP REPORT
+        // ============================================================
+        function completeExam() {
+            clearInterval(countdownTimer);
+            isExamInProgress = false;
+
+            try {
+                const payload = {
+                    submitted: true,
+                    name: studentName,
+                    roll: studentRoll,
+                    answers: selectedAnswers,
+                    submittedAt: new Date().toISOString()
+                };
+                localStorage.setItem(STORAGE_KEY, JSON.stringify(payload));
+            } catch (err) {
+                console.error("Failed to save submission:", err);
+            }
+
+            renderResultScreen(false, true);
+        }
+
+        function getIslamicGrade(percentage) {
+            if (percentage >= 80) return "🏆 গ্রেড: মুমতাজ (অসাধারণ ফলাফল!)";
+            if (percentage >= 65) return "🌟 গ্রেড: জায়্যিদ জিদ্দান (খুব ভালো)";
+            if (percentage >= 50) return "✅ গ্রেড: জায়্যিদ (ভালো)";
+            return "📚 মন্তব্য: আরও গভীর অনুশীলন প্রয়োজন";
+        }
+
+        function renderResultScreen(isAlreadyLocked, autoPromptWhatsApp) {
+            document.getElementById("start-screen").classList.add("hidden");
+            document.getElementById("exam-screen").classList.add("hidden");
+            document.getElementById("result-screen").classList.remove("hidden");
+
+            if (isAlreadyLocked) {
+                document.getElementById("locked-attempt-notice").classList.remove("hidden");
+            }
+
+            let correct = 0;
+            let wrong = 0;
+            let skipped = 0;
+            let wrongOrSkippedNums = [];
+
+            MCQ_BANK.forEach((item, idx) => {
+                const ans = selectedAnswers[idx];
+                if (ans === -1 || ans === undefined) {
+                    skipped++;
+                    wrongOrSkippedNums.push(`${toBengaliNumber(idx + 1)}(অনু.)`);
+                } else if (ans === item.ans) {
+                    correct++;
+                } else {
+                    wrong++;
+                    wrongOrSkippedNums.push(toBengaliNumber(idx + 1));
+                }
+            });
+
+            const total = MCQ_BANK.length;
+            const pct = Math.round((correct / total) * 100);
+
+            document.getElementById("res-student-identity").textContent = `নাম: ${studentName}  |  রোল: ${studentRoll}`;
+            document.getElementById("res-score-big").textContent = toBengaliNumber(correct);
+            document.getElementById("res-percentage-badge").textContent = `${toBengaliNumber(pct)}%`;
+            document.getElementById("res-grade-banner").textContent = getIslamicGrade(pct);
+            document.getElementById("res-correct-count").textContent = toBengaliNumber(correct);
+            document.getElementById("res-wrong-count").textContent = toBengaliNumber(wrong);
+            document.getElementById("res-skipped-count").textContent = toBengaliNumber(skipped);
+
+            const wrongListStr = wrongOrSkippedNums.length > 0 ? wrongOrSkippedNums.join(", ") : "সবগুলো সঠিক হয়েছে";
+
+            generatedWhatsAppReport = 
+`*রাহবার কোচিং সেন্টার, খুলনা*
+📚 বিষয়: হাদিস শরীফ (অধ্যায় ২৬–৩১)
+🎯 টার্গেট: দাখিল ২০২৭
+👨‍🏫 ইন্সট্রাক্টর: কেফায়েত উল্লাহ
+━━━━━━━━━━━━━━━━━━
+👤 শিক্ষার্থীর নাম: ${studentName}
+🔢 রোল নম্বর: ${studentRoll}
+━━━━━━━━━━━━━━━━━━
+🏆 প্রাপ্ত নম্বর: ${toBengaliNumber(correct)} / ${toBengaliNumber(total)} (${toBengaliNumber(pct)}%)
+✅ সঠিক উত্তর: ${toBengaliNumber(correct)}টি
+❌ ভুল উত্তর: ${toBengaliNumber(wrong)}টি
+⏳ অনুত্তরিত: ${toBengaliNumber(skipped)}টি
+━━━━━━━━━━━━━━━━━━
+📝 ভুল/অনুত্তরিত প্রশ্ন নং: ${wrongListStr}`;
+
+            const waHref = `https://wa.me/${INSTRUCTOR_WHATSAPP}?text=${encodeURIComponent(generatedWhatsAppReport)}`;
+            const waBtn = document.getElementById("wa-submit-link");
+            waBtn.href = waHref;
+
+            populateAnswerReview();
+
+            // Automatically open WhatsApp right upon fresh completion
+            if (autoPromptWhatsApp) {
+                setTimeout(() => {
+                    window.open(waHref, "_blank", "noopener,noreferrer");
+                }, 700);
+            }
+        }
+
+        function populateAnswerReview() {
+            const container = document.getElementById("answer-review-container");
+            container.innerHTML = "";
+
+            MCQ_BANK.forEach((item, idx) => {
+                const userAns = selectedAnswers[idx];
+                const isCorrect = userAns === item.ans;
+                const isSkipped = userAns === -1 || userAns === undefined;
+
+                let badgeHtml = "";
+                let boxStyle = "";
+
+                if (isCorrect) {
+                    badgeHtml = `<span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800">✔ সঠিক</span>`;
+                    boxStyle = "border-emerald-200 bg-emerald-50/40";
+                } else if (isSkipped) {
+                    badgeHtml = `<span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-800">⏳ সময় শেষ</span>`;
+                    boxStyle = "border-amber-200 bg-amber-50/40";
+                } else {
+                    badgeHtml = `<span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-red-100 text-red-800">✘ ভুল</span>`;
+                    boxStyle = "border-red-200 bg-red-50/40";
+                }
+
+                const chosenLabel = isSkipped
+                    ? "উত্তর দেওয়া হয়নি"
+                    : `${OPTION_PREFIXES[userAns]}) ${formatBilingualText(item.options[userAns])}`;
+
+                const rightLabel = `${OPTION_PREFIXES[item.ans]}) ${formatBilingualText(item.options[item.ans])}`;
+
+                const card = document.createElement("div");
+                card.className = `p-4 rounded-2xl border ${boxStyle} text-sm space-y-1.5`;
+                card.innerHTML = `
+                    <div class="flex items-start justify-between gap-2">
+                        <p class="font-bold text-slate-900 leading-relaxed">${toBengaliNumber(idx + 1)}. ${formatBilingualText(item.q)}</p>
+                        <div class="shrink-0">${badgeHtml}</div>
+                    </div>
+                    <p class="text-xs text-slate-700">তোমার উত্তর: <span class="font-bold ${isCorrect ? 'text-emerald-700' : 'text-red-700'}">${chosenLabel}</span></p>
+                    ${!isCorrect ? `<p class="text-xs text-emerald-900">সঠিক উত্তর: <span class="font-extrabold">${rightLabel}</span></p>` : ''}
+                `;
+                container.appendChild(card);
+            });
+        }
+
+        function toggleAnswerReview() {
+            const container = document.getElementById("answer-review-container");
+            const arrow = document.getElementById("accordion-arrow");
+            container.classList.toggle("hidden");
+            arrow.classList.toggle("rotate-180");
+        }
+
+        // Clipboard Copy Fallback using document.execCommand('copy')
+        function copyReportToClipboard() {
+            const helper = document.getElementById("clipboard-helper");
+            helper.value = generatedWhatsAppReport;
+            helper.classList.remove("sr-only");
+            helper.select();
+            helper.setSelectionRange(0, 99999);
+            try {
+                document.execCommand("copy");
+                const btnText = document.getElementById("copy-btn-text");
+                btnText.textContent = "✔ রিপোর্ট কপি হয়েছে!";
+                setTimeout(() => {
+                    btnText.textContent = "কপি রিপোর্ট (Copy Report)";
+                }, 2500);
+            } catch (err) {
+                showToast("কপি করা সম্ভব হয়নি, অনুগ্রহ করে WhatsApp বাটনে ক্লিক করুন।");
+            }
+            helper.classList.add("sr-only");
+        }
+
+        // ============================================================
+        // 7. TEACHER RESET CONTROLS
+        // ============================================================
+        function openResetModal() {
+            document.getElementById("teacher-pin-input").value = "";
+            document.getElementById("teacher-reset-modal").classList.remove("hidden");
+        }
+        function closeResetModal() {
+            document.getElementById("teacher-reset-modal").classList.add("hidden");
+        }
+        function confirmTeacherReset() {
+            const enteredPin = document.getElementById("teacher-pin-input").value.trim();
+            if (enteredPin === TEACHER_PIN) {
+                localStorage.removeItem(STORAGE_KEY);
+                closeResetModal();
+                isExamInProgress = false;
+                location.reload();
+            } else {
+                closeResetModal();
+                showToast("ভুল পিন কোড! শুধুমাত্র ইন্সট্রাক্টর রিসেট করতে পারবেন।");
+            }
+        }
+    </script>
+</body>
+</html>
